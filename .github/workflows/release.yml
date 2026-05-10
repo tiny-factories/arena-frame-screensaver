@@ -1,0 +1,40 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build-macos:
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build Release .saver
+        run: |
+          set -euo pipefail
+          xcodebuild -project ArenaFrameScreensaver.xcodeproj \
+            -scheme ArenaFrameScreensaver \
+            -configuration Release \
+            SYMROOT="${GITHUB_WORKSPACE}/build" \
+            ONLY_ACTIVE_ARCH=NO \
+            build
+          test -d "build/Release/ArenaFrameScreensaver.saver"
+
+      - name: Zip bundle for download
+        run: |
+          cd build/Release
+          zip -r "${GITHUB_WORKSPACE}/ArenaFrameScreensaver-macos.zip" ArenaFrameScreensaver.saver
+
+      - name: Upload release asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ArenaFrameScreensaver-macos.zip
+          generate_release_notes: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

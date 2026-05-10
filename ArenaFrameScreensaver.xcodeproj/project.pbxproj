@@ -1,0 +1,266 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		09211042d9604b63855e89dc /* ArenaFrameScreensaverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0819c6b3361245c799b6f6cb /* ArenaFrameScreensaverView.swift */; };
+		0a99861ba26944dabacd3645 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67b180ba64714ca7960d42b5 /* AppSettings.swift */; };
+		22c6eb6a037f43c4812f8d8f /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77c32921e1f64b40aff06f15 /* AppKit.framework */; };
+		53207622f3044549ae8bf012 /* ImageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = f194fdc9cf954251bc6cfefa /* ImageCache.swift */; };
+		aabbccdd0011223344556601 /* ArenaClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1b1795837ca34f0583047fe6 /* ArenaClient.swift */; };
+		86030f9a230c4924bec2689f /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = aabbccdd0011223344556603 /* KeychainHelper.swift */; };
+		aabbccdd0011223344556602 /* ConfigureSheetController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5ba34e6085fa43c4a82cd4b0 /* ConfigureSheetController.swift */; };
+		ba5cf4c41513407395771939 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = fbd68e8184af4dbe9b8bb98b /* Security.framework */; };
+		fd04330cbf17496db26f81c0 /* ScreenSaver.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8ac0023406cf4c9f989e26af /* ScreenSaver.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0819c6b3361245c799b6f6cb /* ArenaFrameScreensaverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArenaFrameScreensaverView.swift; sourceTree = "<group>"; };
+		1b1795837ca34f0583047fe6 /* ArenaClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArenaClient.swift; sourceTree = "<group>"; };
+		5ba34e6085fa43c4a82cd4b0 /* ConfigureSheetController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigureSheetController.swift; sourceTree = "<group>"; };
+		67b180ba64714ca7960d42b5 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		77c32921e1f64b40aff06f15 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		8ac0023406cf4c9f989e26af /* ScreenSaver.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScreenSaver.framework; path = System/Library/Frameworks/ScreenSaver.framework; sourceTree = SDKROOT; };
+		aabbccdd0011223344556603 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		a77f1eeaf0e746e09c63fada /* ArenaFrameScreensaver.saver */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ArenaFrameScreensaver.saver; sourceTree = BUILT_PRODUCTS_DIR; };
+		f194fdc9cf954251bc6cfefa /* ImageCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageCache.swift; sourceTree = "<group>"; };
+		fbd68e8184af4dbe9b8bb98b /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		fd21c06a43cd4e69b15da779 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		04f9251b54ce4850b2e2ff65 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				fd04330cbf17496db26f81c0 /* ScreenSaver.framework in Frameworks */,
+				22c6eb6a037f43c4812f8d8f /* AppKit.framework in Frameworks */,
+				ba5cf4c41513407395771939 /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2b995453745b4a89b7a49616 = {
+			isa = PBXGroup;
+			children = (
+				8a2053cc45c94fedb3bbf1c2 /* ArenaFrameScreensaver */,
+				68141a3283e84fbd9692c107 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		68141a3283e84fbd9692c107 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				a77f1eeaf0e746e09c63fada /* ArenaFrameScreensaver.saver */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8a2053cc45c94fedb3bbf1c2 /* ArenaFrameScreensaver */ = {
+			isa = PBXGroup;
+			children = (
+				0819c6b3361245c799b6f6cb /* ArenaFrameScreensaverView.swift */,
+				1b1795837ca34f0583047fe6 /* ArenaClient.swift */,
+				67b180ba64714ca7960d42b5 /* AppSettings.swift */,
+				5ba34e6085fa43c4a82cd4b0 /* ConfigureSheetController.swift */,
+				f194fdc9cf954251bc6cfefa /* ImageCache.swift */,
+				aabbccdd0011223344556603 /* KeychainHelper.swift */,
+				fd21c06a43cd4e69b15da779 /* Info.plist */,
+			);
+			path = ArenaFrameScreensaver;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7dffeba1e85a4c74b8663c0a /* ArenaFrameScreensaver */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5ba34e6085fa43c4a82cd4b1 /* Build configuration list for PBXNativeTarget "ArenaFrameScreensaver" */;
+			buildPhases = (
+				2aebe36971d14a5c96aadc39 /* Sources */,
+				04f9251b54ce4850b2e2ff65 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ArenaFrameScreensaver;
+			productName = ArenaFrameScreensaver;
+			productReference = a77f1eeaf0e746e09c63fada /* ArenaFrameScreensaver.saver */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		618560343dbf43cb9a5718b0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					7dffeba1e85a4c74b8663c0a = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 1b1795837ca34f0583047fe7 /* Build configuration list for PBXProject "ArenaFrameScreensaver" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2b995453745b4a89b7a49616;
+			productRefGroup = 68141a3283e84fbd9692c107 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7dffeba1e85a4c74b8663c0a /* ArenaFrameScreensaver */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2aebe36971d14a5c96aadc39 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09211042d9604b63855e89dc /* ArenaFrameScreensaverView.swift in Sources */,
+				aabbccdd0011223344556601 /* ArenaClient.swift in Sources */,
+				0a99861ba26944dabacd3645 /* AppSettings.swift in Sources */,
+				aabbccdd0011223344556602 /* ConfigureSheetController.swift in Sources */,
+				53207622f3044549ae8bf012 /* ImageCache.swift in Sources */,
+				86030f9a230c4924bec2689f /* KeychainHelper.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0819c6b3361245c799b6f6cc /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0819c6b3361245c799b6f6cd /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		2aebe36971d14a5c96aadc3a /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ArenaFrameScreensaver/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Screen Savers";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.gndclouds.ArenaFrameScreensaver;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = saver;
+			};
+			name = Debug;
+		};
+		2aebe36971d14a5c96aadc3b /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ArenaFrameScreensaver/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Screen Savers";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.gndclouds.ArenaFrameScreensaver;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = saver;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1b1795837ca34f0583047fe7 /* Build configuration list for PBXProject "ArenaFrameScreensaver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0819c6b3361245c799b6f6cc /* Debug */,
+				0819c6b3361245c799b6f6cd /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5ba34e6085fa43c4a82cd4b1 /* Build configuration list for PBXNativeTarget "ArenaFrameScreensaver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2aebe36971d14a5c96aadc3a /* Debug */,
+				2aebe36971d14a5c96aadc3b /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 618560343dbf43cb9a5718b0 /* Project object */;
+}
